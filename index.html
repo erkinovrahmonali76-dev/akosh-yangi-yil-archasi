@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#071A16" />
+  <title>AKOSH YANGI YIL ARCHASI 2027</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <canvas id="snow-canvas" class="fx-canvas" aria-hidden="true"></canvas>
+  <canvas id="confetti-canvas" class="fx-canvas" aria-hidden="true"></canvas>
+
+  <div class="topbar glass">
+    <button class="brand" data-nav="home" type="button">
+      <span class="brand-mark">AKOSH🎄</span>
+      <span class="brand-year">2027 ❄️</span>
+    </button>
+    <nav class="nav-desktop" id="nav-desktop">
+      <button class="nav-link" data-nav="home">Bosh sahifa</button>
+      <button class="nav-link" data-nav="quiz">Viktorina</button>
+      <button class="nav-link" data-nav="gifts">Sovg‘alar</button>
+      <button class="nav-link" data-nav="city">Shaharcha</button>
+      <button class="nav-link" data-nav="profile">Profil</button>
+      <button class="nav-link" data-nav="rating">Reyting</button>
+      <button class="nav-link" data-nav="admin">Admin</button>
+    </nav>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="music-toggle" type="button" aria-label="Musiqa">🔊</button>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="Menyu">☰</button>
+    </div>
+  </div>
+
+  <div class="mobile-menu glass hidden" id="mobile-menu">
+    <button class="nav-link" data-nav="home">🏠 Bosh sahifa</button>
+    <button class="nav-link" data-nav="quiz">🎯 Viktorina</button>
+    <button class="nav-link" data-nav="gifts">🎁 Sovg‘alar</button>
+    <button class="nav-link" data-nav="wishes">🎅 Tilaklar</button>
+    <button class="nav-link" data-nav="mystery-box">🎁 Sirli quti</button>
+    <button class="nav-link" data-nav="tree-decorator">🎄 Archa bezash</button>
+    <button class="nav-link" data-nav="rating">🏆 Reyting</button>
+    <button class="nav-link" data-nav="greeting-card">📸 Tabriknoma</button>
+    <button class="nav-link" data-nav="city">🏘️ Shaharcha</button>
+    <button class="nav-link" data-nav="advent">📅 Advent</button>
+    <button class="nav-link" data-nav="games">🎮 Mini-o‘yinlar</button>
+    <button class="nav-link" data-nav="post-office">💌 Pochta</button>
+    <button class="nav-link" data-nav="medals">🏅 Medallar</button>
+    <button class="nav-link" data-nav="dream-tree">✨ Orzular daraxti</button>
+    <button class="nav-link" data-nav="photo-booth">🤳 Fotoboodka</button>
+    <button class="nav-link" data-nav="santa-chat">🎅 Qorbobo chat</button>
+    <button class="nav-link" data-nav="gift-exchange">🎁 Sovg‘a almashish</button>
+    <button class="nav-link" data-nav="daily-task">🔥 Kun topshirig‘i</button>
+    <button class="nav-link" data-nav="stats">🌍 Statistika</button>
+    <button class="nav-link" data-nav="year-video">🎬 Yil videosi</button>
+    <button class="nav-link" data-nav="profile">👤 Profil</button>
+    <button class="nav-link" data-nav="santa-journey">🎅 Qorbobo sayohati</button>
+    <button class="nav-link" data-nav="mega-tree">🎄 Umumiy archa</button>
+    <button class="nav-link" data-nav="akosh-awards">🏆 AKOSH Awards</button>
+    <button class="nav-link" data-nav="winter-passport">📘 Pasport</button>
+    <button class="nav-link" data-nav="mystery-portals">🌀 Portallar</button>
+    <button class="nav-link" data-nav="mystery-treasure">🔐 Xazina</button>
+    <button class="nav-link" data-nav="winter-lounge">🔥 Dam olish xonasi</button>
+    <button class="nav-link" data-nav="world-greetings">🌍 Dunyo tabriklari</button>
+    <button class="nav-link" data-nav="magic-night">🌌 Sehrli tun</button>
+    <button class="nav-link" data-nav="winter-collection">🃏 Kolleksiya</button>
+    <button class="nav-link" data-nav="fireworks">🎆 Feyerverk</button>
+    <button class="nav-link" data-nav="fortune-2027">🔮 Bashorat</button>
+    <button class="nav-link" data-nav="snow-globe">❄️ Qor shari</button>
+    <button class="nav-link" data-nav="gift-workshop">🎀 Sovg‘a ustaxonasi</button>
+    <button class="nav-link" data-nav="winter-music">🎵 Musiqa markazi</button>
+    <button class="nav-link" data-nav="admin">🛡️ Admin</button>
+  </div>
+
+  <main id="app-view" class="app-view"></main>
+
+  <div id="toast-container" class="toast-container"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

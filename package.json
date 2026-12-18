@@ -1,0 +1,22 @@
+{
+  "name": "akosh-yangi-yil-archasi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:server": "bun server/index.js",
+    "dev:web": "vite --host 127.0.0.1 --port 5188",
+    "dev": "bun server/dev-runner.js",
+    "build": "vite build",
+    "start": "bun server/index.js",
+    "preview": "vite preview --host 127.0.0.1 --port 5188"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.2.8",
+    "@fontsource/unbounded": "^5.2.8",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
+}

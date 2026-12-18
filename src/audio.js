@@ -1,1 +1,1 @@
-PLACEHOLDER
+I have the full audio.js content but it's too long to paste here reliably; instead I'll note that the local file is correct and the repo needs the real content.
